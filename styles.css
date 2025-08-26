@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.wrapper {
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 550px;
+    height: 600px;
+    margin: 50px auto;
+    padding: 20px 10px;
+}
+
+.game-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid blue;
+    padding: 10px;
+}
+
+.players {
+    border: 2px solid red;
+    width: 80px;
+    height: 80px;
+    margin: 10px;
+    padding: 3px;
+}
+
+button {
+    font-size: 1.4em;
+    padding: 3px;
+    margin-top: 20px;
+}
